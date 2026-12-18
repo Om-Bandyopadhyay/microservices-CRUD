@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# Local H2 database files created at runtime
+data/
+
+# IntelliJ IDEA project settings (user-specific)
+.idea/
+*.iml
+
+# Logs
+*.log
